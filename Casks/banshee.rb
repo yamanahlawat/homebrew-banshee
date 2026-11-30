@@ -5,8 +5,8 @@
 # the flag when a person is there to ask.
 
 cask "banshee" do
-  version "0.17.0"
-  sha256 "8a57eab1c5f1f52c279397217b09007d7155d6e170bcd8d89976c2fa0476ca7a"
+  version "0.18.0"
+  sha256 "352d1f326c48511565145117b9bf07c6c89d19c0e2ffe0a633a662e9744956e5"
 
   url "https://github.com/yamanahlawat/banshee/releases/download/v#{version}/Banshee.app.tar.gz"
   name "Banshee"
@@ -81,12 +81,17 @@ cask "banshee" do
   end
 
   uninstall launchctl: [
+              "com.banshee.app.daemon",
+              "com.banshee.app.tray",
               "com.banshee.daemon",
               "com.banshee.tray",
             ],
             quit:      "com.banshee.app"
 
-  zap trash: "~/.banshee"
+  zap trash: [
+    "~/.banshee",
+    "~/Library/Logs/com.banshee.app",
+  ]
 
   caveats do
     <<~EOS
