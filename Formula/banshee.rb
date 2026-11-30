@@ -1,15 +1,15 @@
 class Banshee < Formula
   desc "Offline local voice daemon: push-to-talk dictation and spoken status feedback for AI coding agents"
   homepage "https://github.com/yamanahlawat/banshee"
-  version "0.17.0"
+  version "0.18.0"
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/yamanahlawat/banshee/releases/download/v0.17.0/banshee-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "ce1fde5dc15fb9114482f4eb2f7b017890d45f7babfa7b78856f526a6405e222"
+      url "https://github.com/yamanahlawat/banshee/releases/download/v0.18.0/banshee-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "65a633622f354ef3e06eaece654b70948340dfb2d03be77bd65a97ea9743084f"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/yamanahlawat/banshee/releases/download/v0.17.0/banshee-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "bb8f42abc926733b0a36d4f8e84c1172fdeaeb8c7a2b3db80da57ef8887bd123"
+      url "https://github.com/yamanahlawat/banshee/releases/download/v0.18.0/banshee-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "2ead40bf3d45079a460403e03b9da5e650260cda2ece3d2b36a568c1184c8b57"
     end
   end
   license "MIT"
